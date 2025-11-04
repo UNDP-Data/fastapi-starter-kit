@@ -1,0 +1,10 @@
+title: "fastAPI Starter Kit"
+version: "0.1.0"
+description: |
+  Welcome to fastAPI Starter Kit, a project template for creating web APIs in Python.
+  
+  Developed and maintained by the DFx team at UNDP.
+contact:
+  name: "UNDP Data Futures Exchange"
+  url: "https://data.undp.org/contact-us"
+  email": "data@undp.org"
