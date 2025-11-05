@@ -8,3 +8,36 @@ contact:
   name: "UNDP Data Futures Exchange"
   url: "https://data.undp.org/contact-us"
   email": "data@undp.org"
+
+# Settings for jinja2 templates to customise the landing page
+header:
+  office:
+    name: "Data Futures Exchange"
+    url: "https://data.undp.org"
+  github_url: "" # link to the source code (if available)
+body:
+  - name: "Swagger UI"
+    path: "/swagger.png"
+    href: "./docs"
+    description: |
+      Explore and interact with the API using Swagger UI, a powerful tool for visualising and
+      testing API endpoints effortlessly.
+  - name: "ReDoc"
+    path: "/redoc.png"
+    href: "./redoc"
+    description: |
+      Dive into the comprehensive API documentation with ReDoc, offering a clean and intuitive
+      interface for understanding and utilising the API.
+  - name: "Changelog"
+    path: "/changelog.png"
+    href: "./changelog"
+    description: |
+      Keep yourself up to date with the latest changes to the API by exploring the release notes
+      in the changelog.
+footer:
+  name: "DFx Projects"
+  links:
+    - name: "UNDP Chat"
+      href: "https://chat.data.undp.org"
+    - name: "UNDP GeoHub"
+      href: "https://undpgeohub.org"

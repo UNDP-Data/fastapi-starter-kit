@@ -1,0 +1,27 @@
+<header class="country-header">
+  <section class="header">
+    <div class="grid-container fluid">
+      <div class="grid-x grid-margin-x align-content-middle">
+        <div class="cell small-8 large-2 shrink align-self-middle top-left">
+          <a href="https://www.undp.org" class="logo" tabindex="0" title="UNDP Logo homepage link">
+              <img alt="UNDP Logo" src="{{ url_for('static', path='/undp-logo-blue.svg') }}"/>
+          </a>
+          <div class="site-title">
+              <span><a href="{{ header.office.url }}" title="{{ header.office.name }} link">
+                  {% filter upper %}
+                    {{ header.office.name }}
+                  {% endfilter %}
+              </a></span>
+              <span><a href="/" title="Homepage">{{ title }}</a></span>
+          </div>
+        </div>
+        <div class="cell small-1 large-auto align-content-middle top-center"></div>
+        <div class="cell small-3 large-auto top-right">
+            {% if github_url %}
+                <a href="{{ header.github_url }}" title="Source Code"><i class="ri-github-fill ri-lg"></i></a>
+            {% endif %}
+        </div>
+      </div>
+    </div>
+  </section>
+</header>

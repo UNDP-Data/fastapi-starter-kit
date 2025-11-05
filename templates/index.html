@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include 'head.html' with context %}
+<body>
+{% include 'header.html' with context %}
+<div style="padding: 3vh 0;">
+    {% for item in body %}
+    <div class="wide-card" style="padding: 3vh 0;">
+        <h6 class="" tabindex="0" data-viewport="true">DOCUMENTATION</h6>
+        <div class="grid-x wide-card__wrapper">
+            <div class="cell medium-6 wide-card__description" data-viewport="true">
+                <div class="card-summary">
+                    <h4 class="" tabindex="0" data-viewport="false">
+                        <a href="{{ item.href }}">{{ item.name }}</a>
+                    </h4>
+                    <p>
+                        <a href="{{ item.href }}">{{ item.description }}</a>
+                    </p>
+                </div>
+                <a class="button button-primary button-arrow" role="button" href="{{ item.href }}">READ MORE</a>
+            </div>
+            <div class="cell medium-6 wide-card__image">
+                <a href="{{ item.href }}">
+                    <img alt="{{ item.name }} image" src="{{ url_for('static', path=item.path) }}"/>
+                </a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% include 'footer.html' with context %}
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include 'head.html' with context %}
+<body>
+{% include 'header.html' with context %}
+<div id="changelog">
+    <h1>Changelog</h1>
+    <nav aria-label="breadcrumbs" data-viewport="true" class="breadcrumb">
+        <ul>
+            <li><a href="/" aria-label="Home">Home</a></li>
+            <li aria-current="Changelog">Changelog</li>
+        </ul>
+    </nav>
+    <ul class="accordion" aria-label="accordion">
+        {% for file_name in file_names %}
+            <li>{% include 'changelogs/' + file_name %}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% include 'footer.html' %}
+</body>
+</html>

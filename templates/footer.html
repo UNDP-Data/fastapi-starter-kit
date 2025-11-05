@@ -1,0 +1,69 @@
+<footer class="footer">
+  <div class="grid-x">
+    <div class="cell medium-10 medium-offset-1 footer-inner">
+      <div class="grid-x footer-head">
+        <div class="cell medium-5">
+          <div class="footer-logo">
+            <a href="https://www.undp.org"
+              ><img
+                alt="UNDP Logo"
+                src="{{ url_for('static', path='/undp-logo-white.svg') }}"
+            /></a>
+            <h5 class="" tabindex="0" data-viewport="false">
+              United Nations<br />Development Programme
+            </h5>
+          </div>
+        </div>
+        <div class="cell medium-4"></div>
+      </div>
+      <div class="grid-x grid-margin-x" data-accordion="mobile">
+        <div class="cell medium-8">
+          <div class="grid-x grid-margin-x footer-items">
+            <div class="cell footer-item">
+              <button
+                type="button"
+                id="footer-item-1"
+                class="footer-heading"
+                tabindex="0"
+                aria-controls="footer-panel-1"
+                aria-expanded="false"
+              >
+                {{ footer.name }}
+              </button>
+              <div
+                id="footer-panel-1"
+                class="footer-panel"
+                aria-label="footer-item-1"
+                aria-hidden="false"
+                role="region"
+              >
+                {% for link in footer.links %}
+                    <a href="{{ link.href }}" title="{{ link.name }}" class="undefined">{{ link.name }}</a>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cell medium-4">
+          <ul class="footer-links">
+            <li><a href="https://www.undp.org/accountability/audit/investigations">Report Fraud, Abuse, Misconduct</a></li>
+            <li><a href="https://www.undp.org/accountability/audit/social-and-environmental-compliance-review-and-stakeholder-response-mechanism">Submit Social Or Environmental Complaint</a></li>
+            <li><a href="https://www.undp.org/scam-alert">Scam Alert</a></li>
+            <li><a href="https://www.undp.org/copyright-terms-use">Terms Of Use</a></li>
+          </ul>
+          <ul class="footer-icons">
+            <li><a href="https://www.undp.org/twitter-redirect" class="twitter-x" title="X">twitter</a></li>
+            <li><a href="https://www.linkedin.com/company/undp/" class="linkedin" title="LinkedIn">linkedIn</a></li>
+            <li><a href="https://www.undp.org/facebook-redirect" class="facebook" title="Facebook">facebook</a></li>
+            <li><a href="https://www.threads.net/@undp" class="threads" title="Threads">instagram</a></li>
+            <li><a href="https://www.instagram.com/UNDP/" class="instagram" title="Instagram">instagram</a></li>
+            <li><a href="https://www.youtube.com/UNDP/" class="youtube" title="Youtube">youtube</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copyright">
+        <p tabindex="0">© United Nations Development Programme</p>
+      </div>
+    </div>
+  </div>
+</footer>
