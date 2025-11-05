@@ -5,10 +5,12 @@ Application definition.
 from pathlib import Path
 
 import yaml
-from fastapi import FastAPI, Request
+from fastapi import Depends, FastAPI, Request
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+
+from .authentication import authenticate
 
 __all__ = ["app"]
 
@@ -61,7 +63,7 @@ async def favicon():
     return FileResponse("./static/favicon.ico")
 
 
-@app.get(path="/foo/{bar}")
+@app.get(path="/foo/{bar}", dependencies=[Depends(authenticate)])
 async def quux(bar: int, baz: str | None = None):
     """
     Example endpoint.
