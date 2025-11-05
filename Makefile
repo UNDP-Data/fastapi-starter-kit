@@ -7,4 +7,4 @@ format:
 test:
 	pytest tests
 run:
-	uvicorn app.main:app
+	uvicorn app.main:app --reload
