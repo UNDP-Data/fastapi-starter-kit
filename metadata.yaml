@@ -8,6 +8,9 @@ contact:
   name: "UNDP Data Futures Exchange"
   url: "https://data.undp.org/contact-us"
   email": "data@undp.org"
+openapi_tags:
+  - name: "users"
+    description: "Endpoints to perform CRUD operations on user data."
 
 # Settings for jinja2 templates to customise the landing page
 header:
